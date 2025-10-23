@@ -27,7 +27,7 @@ Always building, learning, and experimenting with code that actually *does stuff
 💞 **[Find Your Match QwaQwa](https://findyourmatchqwaqwa.africa)** — *LIVE!*  
 A fully functional dating platform built with **HTML, CSS, JavaScript, PHP, and MySQL**, featuring messaging, profiles, and security features.  
 
- **Face Recognition Attendance System** – *C# + Emgu CV*  
+ ****[Recognition Attendance System ](https://github.com/Noone973/Face-Attandance-App)** – *C# + Emgu CV*  
 Recognizes faces, logs attendance, and blends automation with computer vision.  
 
  **Smart Tech Projects:**  
